@@ -1,9 +1,11 @@
 # Contents
-- [Data Manager](#Data-Manager)
-- [Banks](#Banks)
-- [IdGenerators](#IdGenerators)
-- [IO](#IO)
-- _[View (WIP)](#View-WIP)_
+|    |    |
+| --- | --- |
+| [Data Manager](#Data-Manager) | Desc
+| [Banks](#Banks)               | desc
+| [IdGenerators](#IdGenerators) | desc
+| [IO](#IO)                     | desc
+| _[View (WIP)](#View-WIP)_     | desc
 
 # Data Management
 
