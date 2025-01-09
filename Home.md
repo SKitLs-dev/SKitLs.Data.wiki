@@ -4,9 +4,13 @@
   - [Key features and benefits](#Key-features-and-benefits)
 - [Supported platforms and requirements](#Supported-platforms-and-requirements)
 
+
 # What is SKitLs.Data?
 
 SKitLs.Data is a modular library designed for managing data and streamlining I/O operations. It serves as a consolidated solution that unifies various functionalities for seamless data handling and transformations.
+
+_[Back to contents](#Contents)_
+
 
 ## Key features and benefits
 
@@ -18,6 +22,9 @@ SKitLs.Data is a modular library designed for managing data and streamlining I/O
 
 - **High performance** and scalability for handling large datasets.
 
+_[Back to contents](#Contents)_
+
+
 # Supported platforms and requirements
 
 - Platforms: .NET 6.0 and above.
@@ -25,3 +32,5 @@ SKitLs.Data is a modular library designed for managing data and streamlining I/O
 - Dependencies: Minimal reliance on third-party libraries, ensuring lightweight implementation. The only dependency is another library by the same author, [SKitLs.Utils.Extensions](https://github.com/SKitLs-dev/SKitLs.Utils.Extensions), which provides helper extensions for functional programming and collection manipulation
 
 - IDEs: Compatible with Visual Studio, JetBrains Rider, and other .NET-supporting environments.
+
+_[Back to contents](#Contents)_
