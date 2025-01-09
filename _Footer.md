@@ -1,1 +1,1 @@
-Quick Start \t API Reference
+Quick Start    |    API Reference
