@@ -9,7 +9,7 @@
 This library is divided into several namespaces, each responsible for specific functionalities:
 
 - Banks: Contains abstractions and implementations for managing collections of data items, including CRUD operations and structured storage.
-- IdGenerator: Provides tools to generate unique identifiers, supporting both GUID and sequential number-based systems.
+- IdGenerator: Provides tools to generate unique identifiers. Basic implementations provides GUID and sequential number-based systems.
 - IO: Facilitates reading and writing of data to various formats such as JSON and Excel, with extendable mechanisms for custom formats.
 - _View **(WIP)**: Focuses on filtering, sorting, and presenting data collections with robust query options._
 
