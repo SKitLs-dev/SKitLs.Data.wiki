@@ -35,6 +35,6 @@ SKitLs.Data supports efficient data serialization and deserialization. Key featu
 - JSON handling through `JsonIOBase` for basic operations.
 - Excel integration for data export and import using `TableIOBase`, supporting common use cases such as tabular reporting.
 
-Extensible interfaces for custom file types and stream handling, allowing developers to adapt the library to specific needs.
+Extensible interfaces for custom file types and stream handling, allowing developers to adapt the library to specific needs. Detailed information could be found [here](https://github.com/SKitLs-dev/SKitLs.Data/wiki/Advanced-Topics#custom-serialization).
 
 _[Back to contents](#Contents)_
