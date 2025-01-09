@@ -1,4 +1,4 @@
-## Home [EN](https://github.com/SKitLs-dev/SKitLs.Data/wiki) | [RU]()
+## Home [EN](https://github.com/SKitLs-dev/SKitLs.Data/wiki) | [RU](https://github.com/SKitLs-dev/SKitLs.Data/wiki/Home-RU)
 
 ## [Quick Start]
 
