@@ -2,7 +2,7 @@
 
 ### [Quick Start]
 
-## [Core Concepts]
+### \[ [EN](https://github.com/SKitLs-dev/SKitLs.Data/wiki/Core-Concepts) | [RU]() \][Core Concepts]
 
 ## [Guides]
 
