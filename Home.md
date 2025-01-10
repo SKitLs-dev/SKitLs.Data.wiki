@@ -18,7 +18,7 @@ _[Back to contents](#Contents)_
 
 ## Key features and benefits
 
-- **Unified** abstractions for consistent data management.
+- **Unified abstractions** for consistent data management.
 
 - **Native support** for JSON (via System.Text.Json) and basic Excel operations.
 
